@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T20:24:27+00:00",
+  "generated_at": "2026-12-11T10:27:53+00:00",
   "total_signals": 1499,
-  "total_resolved": 1461,
-  "total_correct": 907,
+  "total_resolved": 1462,
+  "total_correct": 908,
   "overall_hit_rate": 62.1,
   "by_tier": {
     "Strong": {
@@ -13,9 +13,9 @@
     },
     "Moderate": {
       "total": 774,
-      "resolved": 750,
-      "correct": 462,
-      "hit_rate": 61.6
+      "resolved": 751,
+      "correct": 463,
+      "hit_rate": 61.7
     },
     "Weak": {
       "total": 78,
@@ -18771,10 +18771,10 @@
       "total_value_usd": 45119.07,
       "entry_price": 0.0475,
       "end_date": "2026-12-31",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2026-10-28"
     },
     {
       "signal_key": "0xfbed47c98ad86f5ddb59c5b2c297559ce1c3601a31aa8820eeab91e34c154524:1",
