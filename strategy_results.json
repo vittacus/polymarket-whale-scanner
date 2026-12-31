@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-31T01:01:55+00:00",
+  "generated_at": "2026-12-31T07:49:30+00:00",
   "total_evaluated": 1499,
-  "total_pending": 37,
+  "total_pending": 38,
   "strategies": {
     "A": {
       "name": "Whale Consensus",
       "description": "3+ top-PnL wallets on same side",
       "hypothesis": "When 3+ top-PnL traders independently hold the same position in the same market, their collective judgment should outperform random chance. These traders have real track records and real money at stake \u2014 consensus among them is a stronger signal than any individual call.",
       "signals_evaluated": 1499,
-      "correct": 908,
+      "correct": 907,
       "wrong": 554,
-      "pending": 37,
+      "pending": 38,
       "win_rate": 62.1,
       "signals": [
         {
@@ -1183,11 +1183,11 @@
           "tier": "Moderate",
           "entry_price": 0.505,
           "whale_direction": "Chicago White Sox",
-          "resolved_outcome": "Chicago White Sox",
-          "resolved_date": "2026-06-16",
+          "resolved_outcome": null,
+          "resolved_date": null,
           "end_date": "2026-06-16",
           "total_value_usd": 96778.64,
-          "result": "correct"
+          "result": "pending"
         },
         {
           "signal_key": "0x39176a48d8d4004debff0f41647c8e84c83638261e3ad8edd2e6683b6c04aafd:0",
