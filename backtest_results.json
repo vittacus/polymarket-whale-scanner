@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T07:49:30+00:00",
+  "generated_at": "2026-12-31T15:56:58+00:00",
   "total_signals": 1499,
-  "total_resolved": 1461,
-  "total_correct": 907,
+  "total_resolved": 1462,
+  "total_correct": 908,
   "overall_hit_rate": 62.1,
   "by_tier": {
     "Strong": {
@@ -13,9 +13,9 @@
     },
     "Moderate": {
       "total": 774,
-      "resolved": 750,
-      "correct": 462,
-      "hit_rate": 61.6
+      "resolved": 751,
+      "correct": 463,
+      "hit_rate": 61.7
     },
     "Weak": {
       "total": 78,
@@ -1448,10 +1448,10 @@
       "total_value_usd": 96778.64,
       "entry_price": 0.505,
       "end_date": "2026-06-16",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "Chicago White Sox",
+      "resolved_date": "2026-06-16"
     },
     {
       "signal_key": "0x39176a48d8d4004debff0f41647c8e84c83638261e3ad8edd2e6683b6c04aafd:0",
