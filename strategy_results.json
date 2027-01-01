@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T02:20:55+00:00",
+  "generated_at": "2027-01-01T09:53:44+00:00",
   "total_evaluated": 1499,
-  "total_pending": 36,
+  "total_pending": 17,
   "strategies": {
     "A": {
       "name": "Whale Consensus",
       "description": "3+ top-PnL wallets on same side",
       "hypothesis": "When 3+ top-PnL traders independently hold the same position in the same market, their collective judgment should outperform random chance. These traders have real track records and real money at stake \u2014 consensus among them is a stronger signal than any individual call.",
       "signals_evaluated": 1499,
-      "correct": 909,
-      "wrong": 554,
-      "pending": 36,
-      "win_rate": 62.1,
+      "correct": 923,
+      "wrong": 559,
+      "pending": 17,
+      "win_rate": 62.3,
       "signals": [
         {
           "signal_key": "0xc0915e57bfa81e7c625bbb7154b9d4f19c2b06a7713cbc96f0cb5ea38c28878e:0",
@@ -1869,11 +1869,11 @@
           "tier": "Moderate",
           "entry_price": 0.51,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 842772.88,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x5db999fad322cea2914535aae5517060c3f80ad6d8c0231cde2124a434d16846:1",
@@ -1883,11 +1883,11 @@
           "tier": "Moderate",
           "entry_price": 0.51,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 355632.12,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x348cd9adf4f6855f58bd9c6dbf9ff251c4142ef77233a5dc95c65b4b61cd2187:0",
@@ -5523,11 +5523,11 @@
           "tier": "Strong",
           "entry_price": 0.515,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "Yes",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 271859.35,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xb5c0abeecb5502e6e8d83155c27819174d8317af3c425c3afc5a8c45257a3793:0",
@@ -7007,11 +7007,11 @@
           "tier": "Strong",
           "entry_price": 0.505,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 898402.65,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xeb59effaba8164e18fa022d3ab889c1868171f599794bbbce7c1b36ef845056e:1",
@@ -7105,11 +7105,11 @@
           "tier": "Moderate",
           "entry_price": 0.505,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 52384.96,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x31327c6fbdc70a44d97f8e8973f536b6a748e01b4c0ca5549ed0910c703b1d7b:1",
@@ -11739,11 +11739,11 @@
           "tier": "Moderate",
           "entry_price": 0.0465,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 915816.16,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x3d2a07d5824841b8bca746b19ff747093d34308209d402fe1d82387e98fe9cde:0",
@@ -13797,11 +13797,11 @@
           "tier": "Strong",
           "entry_price": 0.0425,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 220198.52,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xc564e47b7a853f3e52ea7b8e28d69ed99fcb284929364fd0f8024c2bca03ea96:0",
@@ -13881,11 +13881,11 @@
           "tier": "Moderate",
           "entry_price": 0.0425,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 12289.87,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xd43b4c147fa9240aaa638f0bccb8c56f3f20a3621e1494cd464aa0c8dca142cd:1",
@@ -14133,11 +14133,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 9724.17,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef:1",
@@ -14147,11 +14147,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 21953.96,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xdaa4866bae18be58c5a79d2aeeffd035ec78f1bb49dbd88f72993997778a990f:0",
@@ -14161,11 +14161,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 16655.93,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x5cbbb6467ffed01866c81364f870b002be410478b3d53614c95ac6ff077a06be:0",
@@ -14189,11 +14189,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 13357.75,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2:1",
@@ -14203,11 +14203,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 214341.77,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x61667bf31ebd267b84655d20b438a9d9bec099fd26894613bf5fc3798406350f:0",
@@ -16149,11 +16149,11 @@
           "tier": "Moderate",
           "entry_price": 0.0485,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 100731.3,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xc7189e6fa0f1d494bff5539d7d57a3e57d4bb4fff9f9c9693c361de09072be7f:1",
@@ -18249,11 +18249,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 714689.56,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7:1",
@@ -18263,11 +18263,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 467158.54,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x4c80df6f557bb0b9de08c0301ebdce500dd9bdc58400d9269fb8fab1709ed584:1",
@@ -18277,11 +18277,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 115844.01,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xc7a7dba39f5cb96cfdd06bf99ae1de80eed82dc305fcb31c4601ad8e079c05ac:1",
@@ -19943,11 +19943,11 @@
           "tier": "Strong",
           "entry_price": 0.0265,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 102148.48,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xb7e5cbd9d857bc23b5d7937aebaef0465bdf4c7f1d119d18c84ed43fdf5c91fd:0",
@@ -20027,11 +20027,11 @@
           "tier": "Moderate",
           "entry_price": 0.0265,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 2377.27,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x1db42de3f8cd638a75088b0c091b95a80ef0a1a95e328939366074153887347f:0",
@@ -21006,10 +21006,10 @@
       "description": "Market priced >85% one side \u2014 bet the other",
       "hypothesis": "When a market is priced above 85% on one side, it may be overconfident. Prediction markets systematically overprice certainty at the extremes. Betting against extreme favorites should show positive returns if markets are miscalibrated at the tails. Note: Strategies B and C are tested on identical markets \u2014 same trigger, opposite bets \u2014 so the results are a direct comparison.",
       "signals_evaluated": 829,
-      "correct": 497,
-      "wrong": 306,
-      "pending": 26,
-      "win_rate": 61.9,
+      "correct": 507,
+      "wrong": 310,
+      "pending": 12,
+      "win_rate": 62.1,
       "signals": [
         {
           "signal_key": "0xcd6fde5dbe1305e949c1db4414d87cb184aa33e92c61085849a89d9d939f3a0d:1",
@@ -23357,11 +23357,11 @@
           "tier": "Moderate",
           "entry_price": 0.0465,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 915816.16,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x3d2a07d5824841b8bca746b19ff747093d34308209d402fe1d82387e98fe9cde:0",
@@ -25415,11 +25415,11 @@
           "tier": "Strong",
           "entry_price": 0.0425,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 220198.52,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xc564e47b7a853f3e52ea7b8e28d69ed99fcb284929364fd0f8024c2bca03ea96:0",
@@ -25499,11 +25499,11 @@
           "tier": "Moderate",
           "entry_price": 0.0425,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 12289.87,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xd43b4c147fa9240aaa638f0bccb8c56f3f20a3621e1494cd464aa0c8dca142cd:1",
@@ -25751,11 +25751,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 9724.17,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef:1",
@@ -25765,11 +25765,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 21953.96,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xdaa4866bae18be58c5a79d2aeeffd035ec78f1bb49dbd88f72993997778a990f:0",
@@ -25779,11 +25779,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 16655.93,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x5cbbb6467ffed01866c81364f870b002be410478b3d53614c95ac6ff077a06be:0",
@@ -25807,11 +25807,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 13357.75,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2:1",
@@ -25821,11 +25821,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 214341.77,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x61667bf31ebd267b84655d20b438a9d9bec099fd26894613bf5fc3798406350f:0",
@@ -27767,11 +27767,11 @@
           "tier": "Moderate",
           "entry_price": 0.0485,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 100731.3,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xc7189e6fa0f1d494bff5539d7d57a3e57d4bb4fff9f9c9693c361de09072be7f:1",
@@ -29867,11 +29867,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 714689.56,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7:1",
@@ -29881,11 +29881,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 467158.54,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x4c80df6f557bb0b9de08c0301ebdce500dd9bdc58400d9269fb8fab1709ed584:1",
@@ -29895,11 +29895,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 115844.01,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xc7a7dba39f5cb96cfdd06bf99ae1de80eed82dc305fcb31c4601ad8e079c05ac:1",
@@ -31561,11 +31561,11 @@
           "tier": "Strong",
           "entry_price": 0.0265,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 102148.48,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xb7e5cbd9d857bc23b5d7937aebaef0465bdf4c7f1d119d18c84ed43fdf5c91fd:0",
@@ -31645,11 +31645,11 @@
           "tier": "Moderate",
           "entry_price": 0.0265,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 2377.27,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x1db42de3f8cd638a75088b0c091b95a80ef0a1a95e328939366074153887347f:0",
@@ -32624,10 +32624,10 @@
       "description": "Market priced >85% one side \u2014 bet with the crowd",
       "hypothesis": "Betting the side the market has priced above 85% is a profitable baseline strategy. If the crowd is right most of the time on high-confidence markets, this should show a strong win rate and establish a floor for what any other strategy needs to beat. This is the natural counterpart to Strategy B \u2014 same markets, opposite calls.",
       "signals_evaluated": 829,
-      "correct": 306,
-      "wrong": 497,
-      "pending": 26,
-      "win_rate": 38.1,
+      "correct": 310,
+      "wrong": 507,
+      "pending": 12,
+      "win_rate": 37.9,
       "signals": [
         {
           "signal_key": "0xcd6fde5dbe1305e949c1db4414d87cb184aa33e92c61085849a89d9d939f3a0d:1",
@@ -34975,11 +34975,11 @@
           "tier": "Moderate",
           "entry_price": 0.0465,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 915816.16,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x3d2a07d5824841b8bca746b19ff747093d34308209d402fe1d82387e98fe9cde:0",
@@ -37033,11 +37033,11 @@
           "tier": "Strong",
           "entry_price": 0.0425,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 220198.52,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xc564e47b7a853f3e52ea7b8e28d69ed99fcb284929364fd0f8024c2bca03ea96:0",
@@ -37117,11 +37117,11 @@
           "tier": "Moderate",
           "entry_price": 0.0425,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 12289.87,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xd43b4c147fa9240aaa638f0bccb8c56f3f20a3621e1494cd464aa0c8dca142cd:1",
@@ -37369,11 +37369,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 9724.17,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef:1",
@@ -37383,11 +37383,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 21953.96,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xdaa4866bae18be58c5a79d2aeeffd035ec78f1bb49dbd88f72993997778a990f:0",
@@ -37397,11 +37397,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 16655.93,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x5cbbb6467ffed01866c81364f870b002be410478b3d53614c95ac6ff077a06be:0",
@@ -37425,11 +37425,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 13357.75,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2:1",
@@ -37439,11 +37439,11 @@
           "tier": "Moderate",
           "entry_price": 0.0415,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 214341.77,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x61667bf31ebd267b84655d20b438a9d9bec099fd26894613bf5fc3798406350f:0",
@@ -39385,11 +39385,11 @@
           "tier": "Moderate",
           "entry_price": 0.0485,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 100731.3,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xc7189e6fa0f1d494bff5539d7d57a3e57d4bb4fff9f9c9693c361de09072be7f:1",
@@ -41485,11 +41485,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 714689.56,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7:1",
@@ -41499,11 +41499,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 467158.54,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x4c80df6f557bb0b9de08c0301ebdce500dd9bdc58400d9269fb8fab1709ed584:1",
@@ -41513,11 +41513,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 115844.01,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xc7a7dba39f5cb96cfdd06bf99ae1de80eed82dc305fcb31c4601ad8e079c05ac:1",
@@ -43179,11 +43179,11 @@
           "tier": "Strong",
           "entry_price": 0.0265,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 102148.48,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xb7e5cbd9d857bc23b5d7937aebaef0465bdf4c7f1d119d18c84ed43fdf5c91fd:0",
@@ -43263,11 +43263,11 @@
           "tier": "Moderate",
           "entry_price": 0.0265,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 2377.27,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x1db42de3f8cd638a75088b0c091b95a80ef0a1a95e328939366074153887347f:0",
@@ -44242,10 +44242,10 @@
       "description": "Total whale position >$500k",
       "hypothesis": "Signals where total position size exceeds $500k represent the highest-conviction whale bets. When top traders put serious capital behind a position, that's a qualitatively different signal from a small stake. This filters for only the highest-conviction consensus calls to test whether size predicts accuracy.",
       "signals_evaluated": 46,
-      "correct": 29,
-      "wrong": 13,
-      "pending": 4,
-      "win_rate": 69.0,
+      "correct": 32,
+      "wrong": 14,
+      "pending": 0,
+      "win_rate": 69.6,
       "signals": [
         {
           "signal_key": "0xc0915e57bfa81e7c625bbb7154b9d4f19c2b06a7713cbc96f0cb5ea38c28878e:0",
@@ -44381,11 +44381,11 @@
           "tier": "Moderate",
           "entry_price": 0.51,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 842772.88,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x0c4cd2055d6ea89354ffddc55d6dbcef9355748112ea952fc925f3db6a5c457f:1",
@@ -44563,11 +44563,11 @@
           "tier": "Strong",
           "entry_price": 0.505,
           "whale_direction": "Yes",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 898402.65,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0xa465e5118544b6d4c309728b8666ad2e35c1423d1f1411de5bcc4c3ae04be7ca:0",
@@ -44633,11 +44633,11 @@
           "tier": "Moderate",
           "entry_price": 0.0465,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 915816.16,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0xa73e46d245826d7d83cb597671e5cd205f111d49f29b747f9ac347ac2997e705:1",
@@ -44843,11 +44843,11 @@
           "tier": "Strong",
           "entry_price": 0.0445,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2027-01-01",
           "total_value_usd": 714689.56,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x66f9fbea80942a3424cc5cb4f19eb53960a965913c0152f8348fa46ab7d3eb25:1",

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2027-01-01T02:20:55+00:00",
+  "generated_at": "2027-01-01T09:53:44+00:00",
   "total_signals": 1499,
-  "total_resolved": 1463,
-  "total_correct": 909,
-  "overall_hit_rate": 62.1,
+  "total_resolved": 1482,
+  "total_correct": 923,
+  "overall_hit_rate": 62.3,
   "by_tier": {
     "Strong": {
       "total": 647,
-      "resolved": 634,
-      "correct": 402,
-      "hit_rate": 63.4
+      "resolved": 641,
+      "correct": 408,
+      "hit_rate": 63.7
     },
     "Moderate": {
       "total": 774,
-      "resolved": 752,
-      "correct": 464,
-      "hit_rate": 61.7
+      "resolved": 764,
+      "correct": 472,
+      "hit_rate": 61.8
     },
     "Weak": {
       "total": 78,
@@ -2281,10 +2281,10 @@
       "total_value_usd": 842772.88,
       "entry_price": 0.51,
       "end_date": "2026-12-31",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x5db999fad322cea2914535aae5517060c3f80ad6d8c0231cde2124a434d16846:1",
@@ -2298,10 +2298,10 @@
       "total_value_usd": 355632.12,
       "entry_price": 0.51,
       "end_date": "2026-12-31",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x348cd9adf4f6855f58bd9c6dbf9ff251c4142ef77233a5dc95c65b4b61cd2187:0",
@@ -6718,10 +6718,10 @@
       "total_value_usd": 271859.35,
       "entry_price": 0.515,
       "end_date": "2026-12-31",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "Yes",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xb5c0abeecb5502e6e8d83155c27819174d8317af3c425c3afc5a8c45257a3793:0",
@@ -8520,10 +8520,10 @@
       "total_value_usd": 898402.65,
       "entry_price": 0.505,
       "end_date": "2026-12-31",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": false,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xeb59effaba8164e18fa022d3ab889c1868171f599794bbbce7c1b36ef845056e:1",
@@ -8639,10 +8639,10 @@
       "total_value_usd": 52384.96,
       "entry_price": 0.505,
       "end_date": "2026-12-31",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x31327c6fbdc70a44d97f8e8973f536b6a748e01b4c0ca5549ed0910c703b1d7b:1",
@@ -14266,10 +14266,10 @@
       "total_value_usd": 915816.16,
       "entry_price": 0.0465,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x3d2a07d5824841b8bca746b19ff747093d34308209d402fe1d82387e98fe9cde:0",
@@ -16765,10 +16765,10 @@
       "total_value_usd": 220198.52,
       "entry_price": 0.0425,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xc564e47b7a853f3e52ea7b8e28d69ed99fcb284929364fd0f8024c2bca03ea96:0",
@@ -16867,10 +16867,10 @@
       "total_value_usd": 12289.87,
       "entry_price": 0.0425,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": false,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xd43b4c147fa9240aaa638f0bccb8c56f3f20a3621e1494cd464aa0c8dca142cd:1",
@@ -17173,10 +17173,10 @@
       "total_value_usd": 9724.17,
       "entry_price": 0.0415,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": false,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef:1",
@@ -17190,10 +17190,10 @@
       "total_value_usd": 21953.96,
       "entry_price": 0.0415,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xdaa4866bae18be58c5a79d2aeeffd035ec78f1bb49dbd88f72993997778a990f:0",
@@ -17207,10 +17207,10 @@
       "total_value_usd": 16655.93,
       "entry_price": 0.0415,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": false,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x5cbbb6467ffed01866c81364f870b002be410478b3d53614c95ac6ff077a06be:0",
@@ -17241,10 +17241,10 @@
       "total_value_usd": 13357.75,
       "entry_price": 0.0415,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2:1",
@@ -17258,10 +17258,10 @@
       "total_value_usd": 214341.77,
       "entry_price": 0.0415,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x61667bf31ebd267b84655d20b438a9d9bec099fd26894613bf5fc3798406350f:0",
@@ -19621,10 +19621,10 @@
       "total_value_usd": 100731.3,
       "entry_price": 0.0485,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": false,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xc7189e6fa0f1d494bff5539d7d57a3e57d4bb4fff9f9c9693c361de09072be7f:1",
@@ -22171,10 +22171,10 @@
       "total_value_usd": 714689.56,
       "entry_price": 0.0445,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7:1",
@@ -22188,10 +22188,10 @@
       "total_value_usd": 467158.54,
       "entry_price": 0.0445,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x4c80df6f557bb0b9de08c0301ebdce500dd9bdc58400d9269fb8fab1709ed584:1",
@@ -22205,10 +22205,10 @@
       "total_value_usd": 115844.01,
       "entry_price": 0.0445,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xc7a7dba39f5cb96cfdd06bf99ae1de80eed82dc305fcb31c4601ad8e079c05ac:1",
@@ -24228,10 +24228,10 @@
       "total_value_usd": 102148.48,
       "entry_price": 0.0265,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0xb7e5cbd9d857bc23b5d7937aebaef0465bdf4c7f1d119d18c84ed43fdf5c91fd:0",
@@ -24330,10 +24330,10 @@
       "total_value_usd": 2377.27,
       "entry_price": 0.0265,
       "end_date": "2027-01-01",
-      "resolved": false,
-      "correct": null,
-      "resolved_outcome": null,
-      "resolved_date": null
+      "resolved": true,
+      "correct": true,
+      "resolved_outcome": "No",
+      "resolved_date": "2027-01-01"
     },
     {
       "signal_key": "0x1db42de3f8cd638a75088b0c091b95a80ef0a1a95e328939366074153887347f:0",
