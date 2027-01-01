@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T09:53:44+00:00",
+  "generated_at": "2027-01-01T17:55:29+00:00",
   "total_evaluated": 1499,
-  "total_pending": 17,
+  "total_pending": 16,
   "strategies": {
     "A": {
       "name": "Whale Consensus",
       "description": "3+ top-PnL wallets on same side",
       "hypothesis": "When 3+ top-PnL traders independently hold the same position in the same market, their collective judgment should outperform random chance. These traders have real track records and real money at stake \u2014 consensus among them is a stronger signal than any individual call.",
       "signals_evaluated": 1499,
-      "correct": 923,
+      "correct": 924,
       "wrong": 559,
-      "pending": 17,
+      "pending": 16,
       "win_rate": 62.3,
       "signals": [
         {
@@ -9695,11 +9695,11 @@
           "tier": "Moderate",
           "entry_price": 0.0455,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 76480.41,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x60c2c085ee8c16bc8f2419739a94971d4c9d00f637ead10fc0f540afa1be64e8:1",
@@ -21006,9 +21006,9 @@
       "description": "Market priced >85% one side \u2014 bet the other",
       "hypothesis": "When a market is priced above 85% on one side, it may be overconfident. Prediction markets systematically overprice certainty at the extremes. Betting against extreme favorites should show positive returns if markets are miscalibrated at the tails. Note: Strategies B and C are tested on identical markets \u2014 same trigger, opposite bets \u2014 so the results are a direct comparison.",
       "signals_evaluated": 829,
-      "correct": 507,
+      "correct": 508,
       "wrong": 310,
-      "pending": 12,
+      "pending": 11,
       "win_rate": 62.1,
       "signals": [
         {
@@ -21313,11 +21313,11 @@
           "tier": "Moderate",
           "entry_price": 0.0455,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 76480.41,
-          "result": "pending"
+          "result": "correct"
         },
         {
           "signal_key": "0x60c2c085ee8c16bc8f2419739a94971d4c9d00f637ead10fc0f540afa1be64e8:1",
@@ -32625,8 +32625,8 @@
       "hypothesis": "Betting the side the market has priced above 85% is a profitable baseline strategy. If the crowd is right most of the time on high-confidence markets, this should show a strong win rate and establish a floor for what any other strategy needs to beat. This is the natural counterpart to Strategy B \u2014 same markets, opposite calls.",
       "signals_evaluated": 829,
       "correct": 310,
-      "wrong": 507,
-      "pending": 12,
+      "wrong": 508,
+      "pending": 11,
       "win_rate": 37.9,
       "signals": [
         {
@@ -32931,11 +32931,11 @@
           "tier": "Moderate",
           "entry_price": 0.0455,
           "whale_direction": "No",
-          "resolved_outcome": null,
-          "resolved_date": null,
+          "resolved_outcome": "No",
+          "resolved_date": "2027-01-01",
           "end_date": "2026-12-31",
           "total_value_usd": 76480.41,
-          "result": "pending"
+          "result": "wrong"
         },
         {
           "signal_key": "0x60c2c085ee8c16bc8f2419739a94971d4c9d00f637ead10fc0f540afa1be64e8:1",
